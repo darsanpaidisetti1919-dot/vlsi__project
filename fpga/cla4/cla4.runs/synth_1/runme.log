@@ -1,0 +1,310 @@
+
+*** Running vivado
+    with args -log lab_cla4.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source lab_cla4.tcl
+
+
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 12-nov-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Tue Dec  1 17:54:30 2026
+# Process ID         : 34180
+# Current directory  : D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/cla4.runs/synth_1
+# Command line       : vivado.exe -log lab_cla4.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source lab_cla4.tcl
+# Log file           : D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/cla4.runs/synth_1/lab_cla4.vds
+# Journal file       : D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/cla4.runs/synth_1\vivado.jou
+# Running On         : ll
+# Platform           : Windows 11
+# Operating System   : 26200
+# Processor Detail   : AMD Ryzen 7 7730U with Radeon Graphics         
+# CPU Frequency      : 1996 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 16483 MB
+# Swap memory        : 7784 MB
+# Total Virtual      : 24268 MB
+# Available Virtual  : 2700 MB
+#-----------------------------------------------------------
+
+****** Vivado v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Tue Dec  1 17:54:30 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source lab_cla4.tcl -notrace
+create_project: Time (s): cpu = 00:00:23 ; elapsed = 00:00:16 . Memory (MB): peak = 609.375 ; gain = 271.293
+Command: synth_design -top lab_cla4 -part xc7s50csga324-1
+Starting synth_design
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xc7s50'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xc7s50'
+INFO: [Device 21-403] Loading part xc7s50csga324-1
+INFO: [Designutils 20-5008] Incremental synthesis strategy default
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 22812
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 1352.949 ; gain = 578.113
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'lab_cla4' [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/lab_cla4.v:18]
+INFO: [Synth 8-6157] synthesizing module 'sync2' [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/lab_common.v:5]
+	Parameter W bound to: 16 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'sync2' (0#1) [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/lab_common.v:5]
+INFO: [Synth 8-6157] synthesizing module 'sync2__parameterized0' [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/lab_common.v:5]
+	Parameter W bound to: 4 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'sync2__parameterized0' (0#1) [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/lab_common.v:5]
+INFO: [Synth 8-6157] synthesizing module 'btn_pulse' [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/lab_common.v:15]
+	Parameter DEB_LOG2 bound to: 20 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'btn_pulse' (0#1) [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/lab_common.v:15]
+INFO: [Synth 8-6157] synthesizing module 'cla4_top' [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/cla4_top.v:4]
+INFO: [Synth 8-6157] synthesizing module 'dff' [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/dff.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'dff' (0#1) [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/dff.v:3]
+INFO: [Synth 8-6157] synthesizing module 'cla4' [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/cla4.v:98]
+INFO: [Synth 8-6157] synthesizing module 'pg0' [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/cla4.v:56]
+INFO: [Synth 8-6157] synthesizing module 'nor2' [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/cla4.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'nor2' (0#1) [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/cla4.v:13]
+INFO: [Synth 8-6157] synthesizing module 'aoi21' [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/cla4.v:17]
+INFO: [Synth 8-6155] done synthesizing module 'aoi21' (0#1) [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/cla4.v:17]
+INFO: [Synth 8-6157] synthesizing module 'inv' [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/cla4.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'inv' (0#1) [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/cla4.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'pg0' (0#1) [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/cla4.v:56]
+INFO: [Synth 8-6157] synthesizing module 'pg' [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/cla4.v:47]
+INFO: [Synth 8-6157] synthesizing module 'nand2' [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/cla4.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'nand2' (0#1) [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/cla4.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'pg' (0#1) [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/cla4.v:47]
+INFO: [Synth 8-6157] synthesizing module 'carry4' [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/cla4.v:70]
+INFO: [Synth 8-6157] synthesizing module 'maj' [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/cla4.v:37]
+INFO: [Synth 8-6155] done synthesizing module 'maj' (0#1) [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/cla4.v:37]
+INFO: [Synth 8-6157] synthesizing module 'oai21' [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/cla4.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'oai21' (0#1) [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/cla4.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'carry4' (0#1) [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/cla4.v:70]
+INFO: [Synth 8-6157] synthesizing module 'sum' [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/cla4.v:93]
+INFO: [Synth 8-6157] synthesizing module 'aoi22' [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/cla4.v:29]
+INFO: [Synth 8-6155] done synthesizing module 'aoi22' (0#1) [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/cla4.v:29]
+INFO: [Synth 8-6155] done synthesizing module 'sum' (0#1) [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/cla4.v:93]
+INFO: [Synth 8-6155] done synthesizing module 'cla4' (0#1) [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/cla4.v:98]
+INFO: [Synth 8-6155] done synthesizing module 'cla4_top' (0#1) [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/cla4_top.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'lab_cla4' (0#1) [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/lab_cla4.v:18]
+WARNING: [Synth 8-3917] design lab_cla4 has port led[11] driven by constant 0
+WARNING: [Synth 8-3917] design lab_cla4 has port led[10] driven by constant 0
+WARNING: [Synth 8-3917] design lab_cla4 has port led[9] driven by constant 0
+WARNING: [Synth 8-3917] design lab_cla4 has port led[8] driven by constant 0
+WARNING: [Synth 8-3917] design lab_cla4 has port led[7] driven by constant 0
+WARNING: [Synth 8-3917] design lab_cla4 has port led[6] driven by constant 0
+WARNING: [Synth 8-3917] design lab_cla4 has port led[5] driven by constant 0
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 1472.555 ; gain = 697.719
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 1472.555 ; gain = 697.719
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 1472.555 ; gain = 697.719
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1472.555 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/cla4_top.xdc]
+Finished Parsing XDC File [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/cla4_top.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/cla4_top.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/lab_cla4_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/lab_cla4_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1542.742 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.029 . Memory (MB): peak = 1542.816 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:35 ; elapsed = 00:00:37 . Memory (MB): peak = 1542.816 ; gain = 767.980
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7s50csga324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:35 ; elapsed = 00:00:37 . Memory (MB): peak = 1542.816 ; gain = 767.980
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:35 ; elapsed = 00:00:37 . Memory (MB): peak = 1542.816 ; gain = 767.980
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:36 ; elapsed = 00:00:38 . Memory (MB): peak = 1542.816 ; gain = 767.980
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input    9 Bit       Adders := 1     
+	   3 Input    5 Bit       Adders := 1     
+	   2 Input    3 Bit       Adders := 1     
+	   2 Input    2 Bit       Adders := 1     
++---XORs : 
+	   4 Input      1 Bit         XORs := 1     
+	   2 Input      1 Bit         XORs := 1     
++---Registers : 
+	               16 Bit    Registers := 3     
+	                9 Bit    Registers := 1     
+	                5 Bit    Registers := 2     
+	                4 Bit    Registers := 4     
+	                3 Bit    Registers := 1     
+	                2 Bit    Registers := 2     
+	                1 Bit    Registers := 23    
++---Muxes : 
+	   4 Input    4 Bit        Muxes := 2     
+	   4 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 120 (col length:60)
+BRAMs: 150 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-3917] design lab_cla4 has port led[11] driven by constant 0
+WARNING: [Synth 8-3917] design lab_cla4 has port led[10] driven by constant 0
+WARNING: [Synth 8-3917] design lab_cla4 has port led[9] driven by constant 0
+WARNING: [Synth 8-3917] design lab_cla4 has port led[8] driven by constant 0
+WARNING: [Synth 8-3917] design lab_cla4 has port led[7] driven by constant 0
+WARNING: [Synth 8-3917] design lab_cla4 has port led[6] driven by constant 0
+WARNING: [Synth 8-3917] design lab_cla4 has port led[5] driven by constant 0
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:41 ; elapsed = 00:00:43 . Memory (MB): peak = 1558.637 ; gain = 783.801
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:51 ; elapsed = 00:00:54 . Memory (MB): peak = 1693.988 ; gain = 919.152
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:51 ; elapsed = 00:00:54 . Memory (MB): peak = 1694.211 ; gain = 919.375
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:52 ; elapsed = 00:00:54 . Memory (MB): peak = 1713.309 ; gain = 938.473
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:01:00 ; elapsed = 00:01:03 . Memory (MB): peak = 1979.730 ; gain = 1204.895
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:01:00 ; elapsed = 00:01:03 . Memory (MB): peak = 1979.730 ; gain = 1204.895
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:00 ; elapsed = 00:01:03 . Memory (MB): peak = 1979.730 ; gain = 1204.895
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:01:00 ; elapsed = 00:01:03 . Memory (MB): peak = 1979.730 ; gain = 1204.895
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:01:00 ; elapsed = 00:01:03 . Memory (MB): peak = 1979.730 ; gain = 1204.895
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:01:00 ; elapsed = 00:01:03 . Memory (MB): peak = 1979.730 ; gain = 1204.895
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |BUFG   |     1|
+|2     |CARRY4 |    12|
+|3     |LUT1   |     3|
+|4     |LUT2   |     3|
+|5     |LUT3   |     6|
+|6     |LUT4   |     7|
+|7     |LUT5   |    24|
+|8     |LUT6   |     9|
+|9     |FDRE   |   143|
+|10    |IBUF   |    13|
+|11    |OBUF   |    20|
++------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:01:00 ; elapsed = 00:01:03 . Memory (MB): peak = 1979.730 ; gain = 1204.895
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 7 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:39 ; elapsed = 00:00:59 . Memory (MB): peak = 1979.730 ; gain = 1134.633
+Synthesis Optimization Complete : Time (s): cpu = 00:01:01 ; elapsed = 00:01:03 . Memory (MB): peak = 1979.730 ; gain = 1204.895
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1988.918 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 12 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1992.570 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: a78c622f
+INFO: [Common 17-83] Releasing license: Vivado_Synthesis
+52 Infos, 14 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:07 ; elapsed = 00:01:15 . Memory (MB): peak = 1992.570 ; gain = 1383.195
+Write ShapeDB Complete: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1992.570 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/cla4.runs/synth_1/lab_cla4.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file lab_cla4_utilization_synth.rpt -pb lab_cla4_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Tue Dec  1 17:56:10 2026...

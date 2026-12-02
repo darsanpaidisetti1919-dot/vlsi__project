@@ -1,0 +1,302 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 12-nov-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Tue Dec  1 20:58:14 2026
+# Process ID         : 30912
+# Current directory  : D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/simd_8_p2.runs/synth_1
+# Command line       : vivado.exe -log lab_simd8.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source lab_simd8.tcl
+# Log file           : D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/simd_8_p2.runs/synth_1/lab_simd8.vds
+# Journal file       : D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/simd_8_p2.runs/synth_1\vivado.jou
+# Running On         : ll
+# Platform           : Windows 11
+# Operating System   : 26200
+# Processor Detail   : AMD Ryzen 7 7730U with Radeon Graphics         
+# CPU Frequency      : 1996 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 16483 MB
+# Swap memory        : 8582 MB
+# Total Virtual      : 25066 MB
+# Available Virtual  : 2874 MB
+#-----------------------------------------------------------
+source lab_simd8.tcl -notrace
+create_project: Time (s): cpu = 00:00:18 ; elapsed = 00:00:12 . Memory (MB): peak = 605.758 ; gain = 268.270
+Command: synth_design -top lab_simd8 -part xc7s50csga324-1
+Starting synth_design
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xc7s50'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xc7s50'
+INFO: [Device 21-403] Loading part xc7s50csga324-1
+INFO: [Designutils 20-5008] Incremental synthesis strategy default
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 3400
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1350.352 ; gain = 577.578
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'lab_simd8' [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/lab_simd8.v:23]
+INFO: [Synth 8-6157] synthesizing module 'sync2' [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/lab_common.v:5]
+	Parameter W bound to: 16 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'sync2' (0#1) [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/lab_common.v:5]
+INFO: [Synth 8-6157] synthesizing module 'sync2__parameterized0' [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/lab_common.v:5]
+	Parameter W bound to: 4 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'sync2__parameterized0' (0#1) [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/lab_common.v:5]
+INFO: [Synth 8-6157] synthesizing module 'btn_pulse' [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/lab_common.v:15]
+	Parameter DEB_LOG2 bound to: 20 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'btn_pulse' (0#1) [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/lab_common.v:15]
+INFO: [Synth 8-6157] synthesizing module 'simd8_top' [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/simd8_top.v:4]
+INFO: [Synth 8-6157] synthesizing module 'dff' [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/dff.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'dff' (0#1) [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/dff.v:3]
+INFO: [Synth 8-6157] synthesizing module 'simd8' [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/simd8.v:7]
+INFO: [Synth 8-6157] synthesizing module 'cla4' [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/cla4.v:98]
+INFO: [Synth 8-6157] synthesizing module 'pg0' [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/cla4.v:56]
+INFO: [Synth 8-6157] synthesizing module 'nor2' [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/cla4.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'nor2' (0#1) [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/cla4.v:13]
+INFO: [Synth 8-6157] synthesizing module 'aoi21' [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/cla4.v:17]
+INFO: [Synth 8-6155] done synthesizing module 'aoi21' (0#1) [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/cla4.v:17]
+INFO: [Synth 8-6157] synthesizing module 'inv' [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/cla4.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'inv' (0#1) [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/cla4.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'pg0' (0#1) [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/cla4.v:56]
+INFO: [Synth 8-6157] synthesizing module 'pg' [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/cla4.v:47]
+INFO: [Synth 8-6157] synthesizing module 'nand2' [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/cla4.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'nand2' (0#1) [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/cla4.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'pg' (0#1) [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/cla4.v:47]
+INFO: [Synth 8-6157] synthesizing module 'carry4' [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/cla4.v:70]
+INFO: [Synth 8-6157] synthesizing module 'maj' [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/cla4.v:37]
+INFO: [Synth 8-6155] done synthesizing module 'maj' (0#1) [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/cla4.v:37]
+INFO: [Synth 8-6157] synthesizing module 'oai21' [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/cla4.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'oai21' (0#1) [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/cla4.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'carry4' (0#1) [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/cla4.v:70]
+INFO: [Synth 8-6157] synthesizing module 'sum' [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/cla4.v:93]
+INFO: [Synth 8-6157] synthesizing module 'aoi22' [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/cla4.v:29]
+INFO: [Synth 8-6155] done synthesizing module 'aoi22' (0#1) [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/cla4.v:29]
+INFO: [Synth 8-6155] done synthesizing module 'sum' (0#1) [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/cla4.v:93]
+INFO: [Synth 8-6155] done synthesizing module 'cla4' (0#1) [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/cla4.v:98]
+INFO: [Synth 8-6155] done synthesizing module 'simd8' (0#1) [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/simd8.v:7]
+INFO: [Synth 8-6155] done synthesizing module 'simd8_top' (0#1) [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/simd8_top.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'lab_simd8' (0#1) [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/lab_simd8.v:23]
+WARNING: [Synth 8-3917] design lab_simd8 has port led[11] driven by constant 0
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 1470.879 ; gain = 698.105
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 1470.879 ; gain = 698.105
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 1470.879 ; gain = 698.105
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 1470.879 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/lab_simd8.xdc]
+Finished Parsing XDC File [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/lab_simd8.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/lab_simd8.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/lab_simd8_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/lab_simd8_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1545.633 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.012 . Memory (MB): peak = 1546.312 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:31 ; elapsed = 00:00:34 . Memory (MB): peak = 1546.312 ; gain = 773.539
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7s50csga324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:31 ; elapsed = 00:00:34 . Memory (MB): peak = 1546.312 ; gain = 773.539
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:31 ; elapsed = 00:00:34 . Memory (MB): peak = 1546.312 ; gain = 773.539
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:32 ; elapsed = 00:00:34 . Memory (MB): peak = 1546.312 ; gain = 773.539
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input    5 Bit       Adders := 2     
+	   2 Input    3 Bit       Adders := 1     
+	   2 Input    2 Bit       Adders := 1     
++---XORs : 
+	   4 Input      1 Bit         XORs := 1     
+	   2 Input      1 Bit         XORs := 1     
++---Registers : 
+	               24 Bit    Registers := 1     
+	               16 Bit    Registers := 2     
+	               10 Bit    Registers := 2     
+	                8 Bit    Registers := 2     
+	                4 Bit    Registers := 2     
+	                3 Bit    Registers := 1     
+	                2 Bit    Registers := 2     
+	                1 Bit    Registers := 41    
++---Muxes : 
+	   4 Input    8 Bit        Muxes := 2     
+	   4 Input    1 Bit        Muxes := 2     
+	   2 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 120 (col length:60)
+BRAMs: 150 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-3917] design lab_simd8 has port led[11] driven by constant 0
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:37 ; elapsed = 00:00:39 . Memory (MB): peak = 1552.344 ; gain = 779.570
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:47 ; elapsed = 00:00:49 . Memory (MB): peak = 1696.789 ; gain = 924.016
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:47 ; elapsed = 00:00:50 . Memory (MB): peak = 1728.930 ; gain = 956.156
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:47 ; elapsed = 00:00:50 . Memory (MB): peak = 1728.930 ; gain = 956.156
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:55 ; elapsed = 00:00:58 . Memory (MB): peak = 1983.141 ; gain = 1210.367
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:55 ; elapsed = 00:00:58 . Memory (MB): peak = 1983.141 ; gain = 1210.367
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:56 ; elapsed = 00:00:58 . Memory (MB): peak = 1983.141 ; gain = 1210.367
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:56 ; elapsed = 00:00:58 . Memory (MB): peak = 1983.141 ; gain = 1210.367
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:56 ; elapsed = 00:00:58 . Memory (MB): peak = 1983.141 ; gain = 1210.367
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:56 ; elapsed = 00:00:58 . Memory (MB): peak = 1983.141 ; gain = 1210.367
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Static Shift Register Report:
++------------+--------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|Module Name | RTL Name     | Length | Width | Reset Signal | Pull out first Reg | Pull out last Reg | SRL16E | SRLC32E | 
++------------+--------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|lab_simd8   | lfsr_reg[21] | 4      | 1     | NO           | NO                 | YES               | 1      | 0       | 
++------------+--------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |BUFG   |     1|
+|2     |CARRY4 |    18|
+|3     |LUT1   |     3|
+|4     |LUT2   |     5|
+|5     |LUT3   |    10|
+|6     |LUT4   |    10|
+|7     |LUT5   |    36|
+|8     |LUT6   |    11|
+|9     |SRL16E |     1|
+|10    |FDRE   |   209|
+|11    |IBUF   |    21|
+|12    |OBUF   |    20|
++------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:56 ; elapsed = 00:00:58 . Memory (MB): peak = 1983.141 ; gain = 1210.367
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:37 ; elapsed = 00:00:55 . Memory (MB): peak = 1983.141 ; gain = 1134.934
+Synthesis Optimization Complete : Time (s): cpu = 00:00:56 ; elapsed = 00:00:59 . Memory (MB): peak = 1983.141 ; gain = 1210.367
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1992.328 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 18 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1996.020 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 19e4d676
+INFO: [Common 17-83] Releasing license: Vivado_Synthesis
+54 Infos, 2 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:04 ; elapsed = 00:01:10 . Memory (MB): peak = 1996.020 ; gain = 1390.262
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1996.020 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/simd_8_p2.runs/synth_1/lab_simd8.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file lab_simd8_utilization_synth.rpt -pb lab_simd8_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Tue Dec  1 20:59:43 2026...

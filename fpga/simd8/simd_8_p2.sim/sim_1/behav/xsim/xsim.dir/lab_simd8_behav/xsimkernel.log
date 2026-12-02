@@ -1,0 +1,7 @@
+Running: xsim.dir/lab_simd8_behav/xsimk.exe -simmode gui -wdb lab_simd8_behav.wdb -simrunnum 0 -socket 49775
+Design successfully loaded
+Design Loading Memory Usage: 19160 KB (Peak: 19160 KB)
+Design Loading CPU Usage: 202 ms
+Simulation completed
+Simulation Memory Usage: 20020 KB (Peak: 20020 KB)
+Simulation CPU Usage: 421 ms

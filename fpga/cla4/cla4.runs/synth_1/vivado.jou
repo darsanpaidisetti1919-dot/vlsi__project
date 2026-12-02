@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Tue Dec  1 17:54:30 2026
+# Process ID         : 34180
+# Current directory  : D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/cla4.runs/synth_1
+# Command line       : vivado.exe -log lab_cla4.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source lab_cla4.tcl
+# Log file           : D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/cla4.runs/synth_1/lab_cla4.vds
+# Journal file       : D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/cla4.runs/synth_1\vivado.jou
+# Running On         : ll
+# Platform           : Windows 11
+# Operating System   : 26200
+# Processor Detail   : AMD Ryzen 7 7730U with Radeon Graphics         
+# CPU Frequency      : 1996 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 16483 MB
+# Swap memory        : 7784 MB
+# Total Virtual      : 24268 MB
+# Available Virtual  : 2700 MB
+#-----------------------------------------------------------
+source lab_cla4.tcl -notrace

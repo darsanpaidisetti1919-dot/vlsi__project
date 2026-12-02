@@ -1,0 +1,26 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/cla4.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module inv
+INFO: [VRFC 10-311] analyzing module nand2
+INFO: [VRFC 10-311] analyzing module nor2
+INFO: [VRFC 10-311] analyzing module aoi21
+INFO: [VRFC 10-311] analyzing module oai21
+INFO: [VRFC 10-311] analyzing module aoi22
+INFO: [VRFC 10-311] analyzing module maj
+INFO: [VRFC 10-311] analyzing module pg
+INFO: [VRFC 10-311] analyzing module pg0
+INFO: [VRFC 10-311] analyzing module carry4
+INFO: [VRFC 10-311] analyzing module sum
+INFO: [VRFC 10-311] analyzing module cla4
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/dff.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dff
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/lab_common.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sync2
+INFO: [VRFC 10-311] analyzing module btn_pulse
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/simd8.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module simd8
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/simd8_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module simd8_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/lab_simd8.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lab_simd8
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/simd_8_p2/simd_8_p2.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl

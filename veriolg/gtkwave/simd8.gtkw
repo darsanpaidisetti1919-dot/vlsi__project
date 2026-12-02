@@ -1,0 +1,46 @@
+[*]
+[*] GTKWave Analyzer v3.3.100 (w)1999-2019 BSI
+[*] Tue Dec 01 19:44:30 2026
+[*]
+[dumpfile] "D:\sem3\vlsi_project_submit\veriolg\gtkwave\simd8.vcd"
+[dumpfile_mtime] "Tue Dec 01 19:44:28 2026"
+[dumpfile_size] 18244
+[savefile] "D:\sem3\vlsi_project_submit\veriolg\gtkwave\simd8.gtkw"
+[timestart] 2621280000
+[size] 1000 600
+[pos] -1 -1
+*-15.607397 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 197
+[signals_width] 110
+[sst_expanded] 1
+[sst_vpaned_height] 153
+@22
+tb_simd8.a[7:0]
+tb_simd8.b[7:0]
+@28
+tb_simd8.c4
+tb_simd8.c8
+tb_simd8.cin
+@420
+tb_simd8.errors
+@28
+tb_simd8.exp_c4
+tb_simd8.exp_c8
+@22
+tb_simd8.exp_s[7:0]
+@420
+tb_simd8.hi
+tb_simd8.ia
+tb_simd8.ib
+tb_simd8.ic
+tb_simd8.im
+tb_simd8.lo
+@22
+tb_simd8.s[7:0]
+@28
+tb_simd8.simd_mode
+@420
+tb_simd8.tests
+tb_simd8.total
+[pattern_trace] 1
+[pattern_trace] 0

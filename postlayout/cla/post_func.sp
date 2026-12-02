@@ -1,0 +1,33 @@
+* post_func.sp : post-layout functional test of cla4_reg (extracted layout), clock period 2000 ps
+* handout vector then random vectors, (A, B, C0): F00 F01 F00 F01 861 6A1 A00 EE1 3E1 5F0 670 111 E90 001 7A1 1A1 6A1 4B0 DF1 1B0
+.include ../../02_spice/lib/common.sp
+.include ../load_inv.sp
+.include ../pex/cla4_reg_pex.sp
+Vdd vdd 0 {SUPPLY}
+Vclk clk 0 PULSE(0 {SUPPLY} 975p 50p 50p 950p 2000p)
+Va0 a0 0 PWL(0 1.8 7975p 1.8 8025p 0 15975p 0 16025p 1.8 19975p 1.8 20025p 0 21975p 0 22025p 1.8 23975p 1.8 24025p 0 27975p 0 28025p 1.8 31975p 1.8 32025p 0 35975p 0 36025p 1.8)
+Va1 a1 0 PWL(0 1.8 7975p 1.8 8025p 0 9975p 0 10025p 1.8 17975p 1.8 18025p 0 19975p 0 20025p 1.8 21975p 1.8 22025p 0 23975p 0 24025p 1.8 25975p 1.8 26025p 0 27975p 0 28025p 1.8 29975p 1.8 30025p 0 31975p 0 32025p 1.8 33975p 1.8 34025p 0)
+Va2 a2 0 PWL(0 1.8 7975p 1.8 8025p 0 9975p 0 10025p 1.8 11975p 1.8 12025p 0 13975p 0 14025p 1.8 15975p 1.8 16025p 0 17975p 0 18025p 1.8 21975p 1.8 22025p 0 23975p 0 24025p 1.8 25975p 1.8 26025p 0 27975p 0 28025p 1.8 29975p 1.8 30025p 0 31975p 0 32025p 1.8 37975p 1.8 38025p 0)
+Va3 a3 0 PWL(0 1.8 9975p 1.8 10025p 0 11975p 0 12025p 1.8 15975p 1.8 16025p 0 23975p 0 24025p 1.8 25975p 1.8 26025p 0 35975p 0 36025p 1.8 37975p 1.8 38025p 0)
+Vb0 b0 0 PWL(0 0 17975p 0 18025p 1.8 25975p 1.8 26025p 0 33975p 0 34025p 1.8)
+Vb1 b1 0 PWL(0 0 7975p 0 8025p 1.8 11975p 1.8 12025p 0 13975p 0 14025p 1.8 21975p 1.8 22025p 0 27975p 0 28025p 1.8)
+Vb2 b2 0 PWL(0 0 7975p 0 8025p 1.8 9975p 1.8 10025p 0 13975p 0 14025p 1.8 21975p 1.8 22025p 0 35975p 0 36025p 1.8 37975p 1.8 38025p 0)
+Vb3 b3 0 PWL(0 0 9975p 0 10025p 1.8 11975p 1.8 12025p 0 13975p 0 14025p 1.8 19975p 1.8 20025p 0 23975p 0 24025p 1.8 25975p 1.8 26025p 0 27975p 0 28025p 1.8)
+Vc0 c0 0 PWL(0 0 1975p 0 2025p 1.8 3975p 1.8 4025p 0 5975p 0 6025p 1.8 11975p 1.8 12025p 0 13975p 0 14025p 1.8 17975p 1.8 18025p 0 21975p 0 22025p 1.8 23975p 1.8 24025p 0 25975p 0 26025p 1.8 33975p 1.8 34025p 0 35975p 0 36025p 1.8 37975p 1.8 38025p 0)
+Xdut a0 a1 a2 a3 b0 b1 b2 b3 c0 clk qs0 qs1 qs2 qs3 qc4 vdd 0 cla4_reg_pex
+Xl0 qs0 l0 vdd inv wn=10 wp=20
+Xl1 qs1 l1 vdd inv wn=10 wp=20
+Xl2 qs2 l2 vdd inv wn=10 wp=20
+Xl3 qs3 l3 vdd inv wn=10 wp=20
+Xl4 qc4 l4 vdd inv wn=10 wp=20
+.tran 1p 43000p 0 2p
+.control
+run
+set color0=white
+set color1=black
+set color7=orange
+set xbrushwidth=2
+set curplottitle="P.Saidarsan-2025102047-I-postlayout-functional"
+plot v(clk)+6 v(c0)+4 v(qs3)+2 v(qc4) xlimit 0.5n 12.5n
+.endc
+.end

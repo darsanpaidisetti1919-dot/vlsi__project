@@ -1,0 +1,36 @@
+[*]
+[*] GTKWave Analyzer v3.3.100 (w)1999-2019 BSI
+[*] Tue Dec 01 19:44:19 2026
+[*]
+[dumpfile] "D:\sem3\vlsi_project_submit\veriolg\gtkwave\cla4.vcd"
+[dumpfile_mtime] "Tue Dec 01 19:44:17 2026"
+[dumpfile_size] 75128
+[savefile] "D:\sem3\vlsi_project_submit\veriolg\gtkwave\cla4.gtkw"
+[timestart] 0
+[size] 1000 600
+[pos] -1 -1
+*-20.662441 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 197
+[signals_width] 134
+[sst_expanded] 1
+[sst_vpaned_height] 153
+@22
+tb_cla4.a[3:0]
+tb_cla4.b[3:0]
+@28
+tb_cla4.c0
+tb_cla4.c4
+@420
+tb_cla4.errors
+@22
+tb_cla4.expected[4:0]
+@420
+tb_cla4.ia
+tb_cla4.ib
+tb_cla4.ic
+@22
+tb_cla4.s[3:0]
+@420
+tb_cla4.tests
+[pattern_trace] 1
+[pattern_trace] 0

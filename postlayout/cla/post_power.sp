@@ -1,0 +1,29 @@
+* post_power.sp : post-layout average power of cla4_reg at the post-layout clock limit, 982 ps
+* power = -avg i(Vdd) * 1.8 V from the 2nd clock edge to the end. Vectors (A, B, C0): F00 F01 F00 F01 861 6A1 A00 EE1 3E1 5F0 670 111 E90 001 7A1 1A1 6A1 4B0 DF1 1B0
+.include ../../02_spice/lib/common.sp
+.include ../load_inv.sp
+.include ../pex/cla4_reg_pex.sp
+Vdd vdd 0 {SUPPLY}
+Vclk clk 0 PULSE(0 {SUPPLY} 975p 50p 50p 441p 982p)
+Va0 a0 0 PWL(0 1.8 4412p 1.8 4462p 0 8340p 0 8390p 1.8 10304p 1.8 10354p 0 11286p 0 11336p 1.8 12268p 1.8 12318p 0 14232p 0 14282p 1.8 16196p 1.8 16246p 0 18160p 0 18210p 1.8)
+Va1 a1 0 PWL(0 1.8 4412p 1.8 4462p 0 5394p 0 5444p 1.8 9322p 1.8 9372p 0 10304p 0 10354p 1.8 11286p 1.8 11336p 0 12268p 0 12318p 1.8 13250p 1.8 13300p 0 14232p 0 14282p 1.8 15214p 1.8 15264p 0 16196p 0 16246p 1.8 17178p 1.8 17228p 0)
+Va2 a2 0 PWL(0 1.8 4412p 1.8 4462p 0 5394p 0 5444p 1.8 6376p 1.8 6426p 0 7358p 0 7408p 1.8 8340p 1.8 8390p 0 9322p 0 9372p 1.8 11286p 1.8 11336p 0 12268p 0 12318p 1.8 13250p 1.8 13300p 0 14232p 0 14282p 1.8 15214p 1.8 15264p 0 16196p 0 16246p 1.8 19142p 1.8 19192p 0)
+Va3 a3 0 PWL(0 1.8 5394p 1.8 5444p 0 6376p 0 6426p 1.8 8340p 1.8 8390p 0 12268p 0 12318p 1.8 13250p 1.8 13300p 0 18160p 0 18210p 1.8 19142p 1.8 19192p 0)
+Vb0 b0 0 PWL(0 0 9322p 0 9372p 1.8 13250p 1.8 13300p 0 17178p 0 17228p 1.8)
+Vb1 b1 0 PWL(0 0 4412p 0 4462p 1.8 6376p 1.8 6426p 0 7358p 0 7408p 1.8 11286p 1.8 11336p 0 14232p 0 14282p 1.8)
+Vb2 b2 0 PWL(0 0 4412p 0 4462p 1.8 5394p 1.8 5444p 0 7358p 0 7408p 1.8 11286p 1.8 11336p 0 18160p 0 18210p 1.8 19142p 1.8 19192p 0)
+Vb3 b3 0 PWL(0 0 5394p 0 5444p 1.8 6376p 1.8 6426p 0 7358p 0 7408p 1.8 10304p 1.8 10354p 0 12268p 0 12318p 1.8 13250p 1.8 13300p 0 14232p 0 14282p 1.8)
+Vc0 c0 0 PWL(0 0 1466p 0 1516p 1.8 2448p 1.8 2498p 0 3430p 0 3480p 1.8 6376p 1.8 6426p 0 7358p 0 7408p 1.8 9322p 1.8 9372p 0 11286p 0 11336p 1.8 12268p 1.8 12318p 0 13250p 0 13300p 1.8 17178p 1.8 17228p 0 18160p 0 18210p 1.8 19142p 1.8 19192p 0)
+Xdut a0 a1 a2 a3 b0 b1 b2 b3 c0 clk qs0 qs1 qs2 qs3 qc4 vdd 0 cla4_reg_pex
+Xl0 qs0 l0 vdd inv wn=10 wp=20
+Xl1 qs1 l1 vdd inv wn=10 wp=20
+Xl2 qs2 l2 vdd inv wn=10 wp=20
+Xl3 qs3 l3 vdd inv wn=10 wp=20
+Xl4 qc4 l4 vdd inv wn=10 wp=20
+.tran 1p 21622p 0 2p
+.meas tran ivdd avg i(Vdd) from=1982p to=20640p
+.meas tran pavg param='-ivdd*1.8'
+.control
+run
+.endc
+.end

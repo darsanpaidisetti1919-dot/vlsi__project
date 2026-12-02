@@ -1,0 +1,149 @@
+magic
+tech scmos
+timestamp 1796118585
+<< checkpaint >>
+rect 1442 522 1590 532
+rect -67 417 2355 522
+rect -67 347 2367 417
+rect -79 3 2367 347
+rect -79 -67 2355 3
+<< nwell >>
+rect 0 312 2288 353
+rect 0 231 2288 272
+rect 0 38 2288 79
+<< metal1 >>
+rect 0 344 2300 350
+rect -12 274 2288 280
+rect -12 199 -6 274
+rect 2294 269 2300 344
+rect 0 263 2300 269
+rect -12 193 2288 199
+rect -12 6 -6 193
+rect 2294 76 2300 263
+rect 0 70 2300 76
+rect -12 0 2288 6
+<< metal2 >>
+rect 327 308 330 313
+rect 695 308 698 313
+rect 15 298 18 303
+rect 31 298 34 303
+rect 383 298 386 303
+rect 399 298 402 303
+rect 1487 302 1490 307
+rect 1503 302 1506 307
+rect 1519 302 1522 460
+rect 2023 308 2026 313
+rect 2247 308 2250 313
+rect 759 294 762 299
+rect 1711 298 1714 303
+rect 1727 298 1730 303
+rect 1097 223 1100 228
+rect 1129 217 1132 261
+rect 1185 213 1188 261
+rect 327 34 330 39
+rect 695 34 698 39
+rect 15 24 18 29
+rect 31 24 34 29
+rect 383 24 386 29
+rect 399 24 402 29
+rect 759 20 762 186
+rect 2023 34 2026 39
+rect 2247 34 2250 39
+rect 1487 28 1490 33
+rect 1503 28 1506 33
+rect 1519 28 1522 33
+rect 1711 24 1714 29
+rect 1727 24 1730 29
+<< m3contact >>
+rect 1518 460 1523 465
+rect 1128 261 1133 266
+rect 1184 261 1189 266
+rect 758 186 763 191
+<< metal3 >>
+rect 1514 461 1518 464
+rect 1124 262 1128 265
+rect 1189 262 1509 265
+rect 763 187 1119 190
+<< m4contact >>
+rect 1509 460 1514 465
+rect 1119 261 1124 266
+rect 1509 261 1514 266
+rect 1119 186 1124 191
+<< metal4 >>
+rect 1510 266 1513 460
+rect 1120 191 1123 261
+use cla4  xhi
+timestamp 1796118583
+transform 1 0 0 0 1 274
+box 0 0 2288 181
+use cgate  xg
+timestamp 1796118585
+transform 1 0 1082 0 1 193
+box 0 0 112 79
+use cla4  xlo
+timestamp 1796118583
+transform 1 0 0 0 1 0
+box 0 0 2288 181
+<< labels >>
+rlabel metal2 1504 30 1504 30 0 a0
+port 1 nsew
+rlabel metal2 384 26 384 26 0 a1
+port 2 nsew
+rlabel metal2 16 26 16 26 0 a2
+port 3 nsew
+rlabel metal2 1712 26 1712 26 0 a3
+port 4 nsew
+rlabel metal2 1504 304 1504 304 0 a4
+port 5 nsew
+rlabel metal2 384 300 384 300 0 a5
+port 6 nsew
+rlabel metal2 16 300 16 300 0 a6
+port 7 nsew
+rlabel metal2 1712 300 1712 300 0 a7
+port 8 nsew
+rlabel metal2 1488 30 1488 30 0 b0
+port 9 nsew
+rlabel metal2 400 26 400 26 0 b1
+port 10 nsew
+rlabel metal2 32 26 32 26 0 b2
+port 11 nsew
+rlabel metal2 1728 26 1728 26 0 b3
+port 12 nsew
+rlabel metal2 1488 304 1488 304 0 b4
+port 13 nsew
+rlabel metal2 400 300 400 300 0 b5
+port 14 nsew
+rlabel metal2 32 300 32 300 0 b6
+port 15 nsew
+rlabel metal2 1728 300 1728 300 0 b7
+port 16 nsew
+rlabel metal2 1520 30 1520 30 0 cin
+port 17 nsew
+rlabel metal2 1098 225 1098 225 0 mode
+port 18 nsew
+rlabel metal2 2248 36 2248 36 0 s0
+port 19 nsew
+rlabel metal2 696 36 696 36 0 s1
+port 20 nsew
+rlabel metal2 328 36 328 36 0 s2
+port 21 nsew
+rlabel metal2 2024 36 2024 36 0 s3
+port 22 nsew
+rlabel metal2 2248 310 2248 310 0 s4
+port 23 nsew
+rlabel metal2 696 310 696 310 0 s5
+port 24 nsew
+rlabel metal2 328 310 328 310 0 s6
+port 25 nsew
+rlabel metal2 2024 310 2024 310 0 s7
+port 26 nsew
+rlabel metal2 760 22 760 22 0 c4
+port 27 nsew
+rlabel metal2 760 296 760 296 0 c8
+port 28 nsew
+rlabel metal1 1144 73 1144 73 0 vdd
+port 29 nsew
+rlabel metal1 1144 3 1144 3 0 gnd
+port 30 nsew
+rlabel m3contact 1186 263 1186 263 0 cin1
+<< end >>

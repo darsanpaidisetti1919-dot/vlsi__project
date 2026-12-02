@@ -1,0 +1,47 @@
+[*]
+[*] GTKWave Analyzer v3.3.100 (w)1999-2019 BSI
+[*] Tue Dec 01 19:47:13 2026
+[*]
+[dumpfile] "D:\sem3\vlsi_project_submit\veriolg\gtkwave\simd8_top.vcd"
+[dumpfile_mtime] "Tue Dec 01 19:47:11 2026"
+[dumpfile_size] 3656
+[savefile] "D:\sem3\vlsi_project_submit\veriolg\gtkwave\simd8_top.gtkw"
+[timestart] 5242756000
+[size] 1000 600
+[pos] -1 -1
+*-16.607393 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 197
+[signals_width] 110
+[sst_expanded] 1
+[sst_vpaned_height] 153
+@22
+tb_simd8_top.a[7:0]
+tb_simd8_top.b[7:0]
+@28
+tb_simd8_top.c4
+tb_simd8_top.c8
+tb_simd8_top.cin
+tb_simd8_top.clk
+@420
+tb_simd8_top.errors
+@28
+tb_simd8_top.exp_c4
+tb_simd8_top.exp_c8
+@22
+tb_simd8_top.exp_s[7:0]
+@420
+tb_simd8_top.hi
+tb_simd8_top.ia
+tb_simd8_top.ib
+tb_simd8_top.ic
+tb_simd8_top.im
+tb_simd8_top.lo
+@22
+tb_simd8_top.s[7:0]
+@28
+tb_simd8_top.simd_mode
+@420
+tb_simd8_top.tests
+tb_simd8_top.total
+[pattern_trace] 1
+[pattern_trace] 0

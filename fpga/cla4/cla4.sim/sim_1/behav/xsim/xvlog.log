@@ -1,0 +1,21 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/cla4.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module inv
+INFO: [VRFC 10-311] analyzing module nand2
+INFO: [VRFC 10-311] analyzing module nor2
+INFO: [VRFC 10-311] analyzing module aoi21
+INFO: [VRFC 10-311] analyzing module oai21
+INFO: [VRFC 10-311] analyzing module aoi22
+INFO: [VRFC 10-311] analyzing module maj
+INFO: [VRFC 10-311] analyzing module pg
+INFO: [VRFC 10-311] analyzing module pg0
+INFO: [VRFC 10-311] analyzing module carry4
+INFO: [VRFC 10-311] analyzing module sum
+INFO: [VRFC 10-311] analyzing module cla4
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/cla4_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cla4_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/dff.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dff
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/tb_cla4_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_cla4_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/sem3/vlsi/VLSI_Course_Project/VLSI_Project_Kit/VLSI_Course_Project/06_fpga/manual/cla4/cla4.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl
